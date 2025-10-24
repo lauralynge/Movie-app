@@ -1,0 +1,22 @@
+body {
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  background-color: oldlace;
+}
+
+h1 {
+  color: darkblue;
+  font-size: xx-large;
+}
+
+p {
+  font-size: medium;
+  color: darkblue;
+}
+
+h2 {
+  color: darkred;
+}
+
+p {
+  line-height: 1.5;
+}
