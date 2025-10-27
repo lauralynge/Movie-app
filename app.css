@@ -8,15 +8,16 @@ h1 {
   font-size: xx-large;
 }
 
+h2 {
+  color: darkblue;
+  margin-top: 70px;
+}
+h3 {
+  margin-top: 50px;
+}
+
 p {
   font-size: medium;
-  color: darkblue;
-}
-
-h2 {
-  color: darkred;
-}
-
-p {
+  color: black;
   line-height: 1.5;
 }
